@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+}
+
+/* PORTADA */
+#portada {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #ff4d6d, #ff8fab, #ffc2d1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  transition: opacity 1s ease;
+}
+
+#portada img {
+  width: 250px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.oculto {
+  opacity: 0;
+  pointer-events: none;
+}
+
+button {
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #222;
+  color: white;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #444;
+}
+
+/* APP */
+#app {
+  padding: 20px;
+  display: none;
+}
+
+.card {
+  max-width: 500px;
+  margin: auto;
+}
+
+img {
+  width: 60%;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  max-width: 100%;
+  height: auto;
+}
+
+/* GALERÍA */
+.gallery img {
+  width: 150px;
+  margin: 10px;
+  border-radius: 15px;
+}
+
+.heart {
+  position: fixed;
+  color: #ff4d6d;
+  font-size: 20px;
+  animation: floatUp 3s linear forwards;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-200px); opacity: 0; }
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+
+  body {
+    font-size: 16px;
+  }
+
+  /* PORTADA */
+  #portada img {
+    width: 70%;
+  }
+
+  #portada h1 {
+    font-size: 22px;
+  }
+
+  #portada p {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+
+  /* QUIZ */
+  .card img {
+    width: 90%;
+  }
+
+  h2 {
+    font-size: 18px;
+    padding: 0 10px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  /* GALERÍA */
+  .gallery img {
+    width: 45%;
+  }
+}
+
+.quiz-bg {
+  background-image: url("img/fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.negro {
+  color: black;
+}
+
+#gift {
+  font-size: 80px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  display: inline-block;
+}
+
+#gift:hover {
+  transform: scale(1.2);
+}
+
+#intro {
+  position: fixed;
+  inset: 0;
+  background: black;
+  z-index: 9999;
+  animation: fadeOut 2s ease forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
